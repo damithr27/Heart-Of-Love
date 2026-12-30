@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart Of Love</title>
+<meta name="claude:search" content="An animated love card. A small hand-drawn character sketches itself, points at a pink heart, then 91 little red hearts drop in as Tetris-like pieces to stack into one big heart, and the words I Love You fade in. Plays on open, tap to replay. Looks like a cute doodle on a cream card over a dark page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d1c21;--card:#f7f2f1;--w:min(92vw,720px)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg)}
+body{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--w)*.1);padding:4vh 0;font-family:Poppins,system-ui,sans-serif;color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<h1 class="ttl">Heart Of Love</h1>
+<style>
+.ttl{margin:0;font-style:italic;font-weight:500;font-size:calc(var(--w)*.069);letter-spacing:.01em;line-height:1.1;text-align:center}
+.card{width:var(--w);aspect-ratio:671/452;display:block;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card svg{width:100%;height:100%;display:block;overflow:visible}
+.again{margin-top:calc(var(--w)*-.04);background:none;border:1px solid #ffffff40;color:#ffffffb0;font:italic 500 .85rem Poppins,system-ui,sans-serif;padding:.45em 1.1em;border-radius:99px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .6s,background .2s}
+.again.on{opacity:1;pointer-events:auto}
+.again:hover{background:#ffffff18}
+</style>
+<div class="card" id="card" title="Tap to replay">
+<svg viewBox="0 0 671 452" role="img" aria-label="A little doodle character points at a pink heart while red hearts stack into one big heart, then the words I Love You appear.">
+<defs>
+<radialGradient id="hg" cx=".3" cy=".25" r=".9"><stop offset="0" stop-color="#e41e3b"/><stop offset=".55" stop-color="#c10a2a"/><stop offset="1" stop-color="#970019"/></radialGradient>
+<symbol id="hh" viewBox="0 0 24 22" overflow="visible"><path d="M12 21.2C4.2 14.6 1 10.6 1 6.8 1 3.4 3.5 1 6.5 1c2.4 0 4.4 1.3 5.5 3.5C13.1 2.3 15.1 1 17.5 1 20.5 1 23 3.4 23 6.8c0 3.8-3.200 7.800-11 14.400Z" fill="url(#hg)" stroke="#8f0019" stroke-width=".8"/><path d="M4.200 5.800C4.600 4.200 5.800 3.200 7.200 3.200" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.200" stroke-linecap="round"/></symbol>
+<filter id="blur" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="671" height="452" rx="50" fill="#f7f2f1"/>
+<g transform="translate(68 212) scale(.2)" fill="none" stroke="#0d0d0d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path class="d" data-a="0" data-b=".3" pathLength="1" d="M152 450C85 425 40 350 43 260 45 150 120 85 230 78 330 70 440 105 480 190 505 245 500 330 462 385 450 402 440 412 430 424"/>
+<path class="d" data-a=".3" data-b=".6" pathLength="1" d="M432 424C485 392 540 360 590 332 575 322 563 316 568 304 575 294 602 296 616 312 632 320 655 304 690 312 700 320 690 332 672 342 662 350 650 354 654 366 660 386 655 400 640 402L600 410"/>
+<path class="d" data-a=".58" data-b=".72" pathLength="1" d="M600 410C555 436 500 476 452 502"/>
+<path class="d" data-a="1" data-b="1.15" pathLength="1" d="M157 452C160 485 148 505 132 522 120 535 112 545 118 552 126 568 140 578 152 590"/>
+<path class="d" data-a="1.15" data-b="1.9" pathLength="1" d="M180 500C178 560 168 640 160 705L150 712 150 745 290 745 290 698C292 676 302 672 314 672 328 674 330 700 336 728 338 738 346 742 360 742L450 744C478 738 492 730 496 722L493 700 472 692C462 650 452 590 442 545 436 515 425 482 408 452"/>
+<g stroke="none" fill="#0d0d0d"><ellipse class="f" data-a="2" cx="340" cy="235" rx="14" ry="19"/><ellipse class="f" data-a="2.12" cx="190" cy="253" rx="17" ry="20"/></g>
+<path class="d" data-a="2.2" data-b="2.38" pathLength="1" stroke-width="13" d="M240 282Q272 314 312 282"/>
+<g class="f" data-a="2.3" data-b="2.45"><ellipse cx="165" cy="312" rx="26" ry="20" fill="#f6b8c2" stroke="none" opacity=".55"/><ellipse cx="392" cy="282" rx="24" ry="17" fill="#f6b8c2" stroke="none" opacity=".55"/><path stroke="#e68ca0" stroke-width="7" opacity=".85" d="M150 298L156 326M176 302L184 330M376 290L386 272M398 285L410 268"/></g>
+<path class="f" data-a="2.78" data-b="2.92" fill="#f4b0bd" stroke="none" transform="rotate(-9 705 215)" d="M702 268C655 245 635 200 655 175 672 155 700 160 708 185 715 160 748 150 768 172 790 200 752 245 702 268Z"/>
+<path class="d" data-a="2.5" data-b="2.8" pathLength="1" stroke="#ea8ea0" stroke-width="7" transform="rotate(-9 705 215)" d="M702 268C655 245 635 200 655 175 672 155 700 160 708 185 715 160 748 150 768 172 790 200 752 245 702 268Z"/>
+<path class="f" data-a="2.85" data-b="2.95" stroke="#e77f93" stroke-width="7" opacity=".8" transform="rotate(-9 705 215)" d="M676 190L680 232M735 175L738 218"/>
+<path class="d" data-a="3" data-b="3.12" pathLength="1" stroke-width="12" d="M722 344C718 380 712 415 708 438M716 394C738 380 760 392 752 412 745 430 726 436 710 432"/>
+<path class="d" data-a="3.12" data-b="3.24" pathLength="1" stroke-width="12" d="M786 292L789 308M796 330L790 408"/>
+<path class="d" data-a="3.24" data-b="3.45" pathLength="1" stroke-width="12" d="M822 325C820 360 822 395 845 400 862 400 866 370 864 330M864 332L868 402"/>
+</g>
+<g id="hearts"></g>
+<ellipse id="glow" cx="360" cy="350" rx="140" ry="32" fill="#f7bccb" opacity="0" filter="url(#blur)"/>
+<text id="txt" x="360" y="358.500" text-anchor="middle" font-family="'Times New Roman',Tinos,'Liberation Serif',Times,serif" font-weight="400" font-size="44.500" fill="#a50c2f" stroke="#a50c2f" stroke-width=".9" paint-order="stroke" opacity="0" style="filter:drop-shadow(0 3px 1.500px rgba(240,120,150,.55))">I Love You</text>
+</svg>
+</div>
+<button class="again" id="again" type="button">&#8635; Replay</button>
+<script>
+(function(){
+var PIECES=[[3.43,[[5,1],[5,2],[6,2],[6,3]]],[3.8,[[5,3],[5,4],[5,5],[6,4]]],[3.87,[[3,1],[4,0],[4,1],[4,2]]],[4.2,[[3,2],[3,3],[4,3],[4,4]]],[4.4,[[3,6],[3,7],[4,5],[4,6]]],[4.57,[[1,1],[2,0],[2,1],[3,0]]],[4.8,[[1,4],[2,4],[3,4],[3,5]]],[4.9,[[1,6],[2,5],[2,6],[2,7]]],[5.2,[[0,8],[1,8],[1,9],[2,8]]],[5.23,[[0,3],[1,3],[2,2],[2,3]]],[5.6,[[-2,2],[-1,2],[0,2],[1,2]]],[5.8,[[0,4],[0,5],[0,6],[1,5]]],[5.93,[[-1,8],[-1,9],[0,9],[0,10]]],[6.2,[[-1,6],[-1,7],[0,7],[1,7]]],[6.3,[[-3,1],[-3,2],[-2,1],[-1,1]]],[6.6,[[-3,3],[-2,3],[-1,3],[-1,4]]],[6.63,[[-2,4],[-2,5],[-2,6],[-1,5]]],[7.0,[[-3,6],[-3,7],[-2,7],[-2,8]]],[7.17,[[-5,5],[-4,5],[-4,6],[-3,5]]],[7.33,[[-4,0],[-4,1],[-3,0],[-2,0]]],[7.6,[[-5,1],[-5,2],[-4,2],[-4,3]]],[7.7,[[-5,3],[-5,4],[-4,4],[-3,4]]],[8.0,[[-6,2],[-6,3],[-6,4]]]];
+var NS='http://www.w3.org/2000/svg',XL='http://www.w3.org/1999/xlink';
+var hearts=document.getElementById('hearts'),gl=document.getElementById('glow'),tx=document.getElementById('txt'),btn=document.getElementById('again');
+var HX=359.1,HY=40.8,P=23.5,W=23.5,H=21.5,DROP=70,END=11.2;
+var list=[];
+PIECES.forEach(function(p){p[1].forEach(function(c){
+  var u=document.createElementNS(NS,'use');
+  u.setAttribute('href','#hh');u.setAttributeNS(XL,'xlink:href','#hh');
+  u.setAttribute('x',(HX+P*c[0]-W/2).toFixed(2));u.setAttribute('y',(HY+P*c[1]-H/2).toFixed(2));
+  u.setAttribute('width',W);u.setAttribute('height',H);u.style.display='none';
+  hearts.appendChild(u);list.push({el:u,t:p[0],on:false});
+});});
+var strokes=[].slice.call(document.querySelectorAll('.d')),fills=[].slice.call(document.querySelectorAll('.f'));
+var clamp=function(x){return x<0?0:x>1?1:x};
+var prog=function(t,a,b){return clamp((t-a)/(b-a))};
+function render(t){
+  strokes.forEach(function(s){var p=prog(t,+s.dataset.a,+s.dataset.b);
+    s.style.strokeDasharray='1 1';s.style.strokeDashoffset=1-p;s.style.visibility=p>0?'visible':'hidden';});
+  fills.forEach(function(f){var a=+f.dataset.a,b=f.dataset.b?+f.dataset.b:a+.06;f.style.opacity=prog(t,a,b);});
+  list.forEach(function(h){var on=t>=h.t;if(on!==h.on){h.on=on;h.el.style.display=on?'':'none';}});
+  hearts.setAttribute('transform','translate(0 '+(DROP*(1-prog(t,8.1,9.9))).toFixed(2)+')');
+  var k=prog(t,9.3,10);tx.setAttribute('opacity',k);gl.setAttribute('opacity',(k*.5).toFixed(3));
+  btn.classList.toggle('on',t>=END);
+}
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var t=0,last=0,raf=0;
+function tick(now){var dt=Math.min((now-last)/1000,.1);last=now;t+=dt;render(t);if(t<END)raf=requestAnimationFrame(tick);}
+function play(){cancelAnimationFrame(raf);t=0;render(0);last=performance.now();raf=requestAnimationFrame(tick);}
+window.heartSeek=function(x){cancelAnimationFrame(raf);t=x;render(x);};
+document.getElementById('card').addEventListener('click',function(){if(!reduce)play();});
+btn.addEventListener('click',play);
+if(reduce){t=END;render(END);}else{play();}
+})();
+</script>
+</body>
+</html>
